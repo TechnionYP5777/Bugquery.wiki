@@ -12,7 +12,7 @@ To contribute to BugQuery, clone it with `git`: navigate to your Eclipse workspa
  - **BugQueryParent** is a stub.
 
 ## BugQueryPlugin
-Note: If you'd like to contribute to the plug-in, please use [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/heliosr).
+Note: If you'd like to contribute to the plug-in, please use [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon2rc3).
 ### Plug-in Contents
 - `com.bugquery.actions` has handlers for the commands BugQuery supports. They all send their input to `SendTrace`, which extract a stack trace from the input and sends it to the local server.
 - `com.bugquery.stacktrace`: `GetTrace.java` implements several methods of stack trace collection, `ExtractTrace.java` uses a regex to extract a stack trace from the input.
