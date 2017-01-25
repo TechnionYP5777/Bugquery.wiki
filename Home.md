@@ -8,3 +8,4 @@
 https://docs.google.com/document/d/1goKYhJto3HvRsYinj21ygbbvgLcAJ7uM-_5SgMo0hLc/edit?usp=sharing), 13.12.16; Weekly Updates, Server Talk, New Weekly Goals
 - [5th Meeting](https://docs.google.com/document/d/1pPCdrpbIOWzavyGII1kIfUGPsCT1_-yt5C5k_sfnvSQ/edit?usp=sharing), 20.12.16; Weekly Update, Prototype Discussion, Goals for Next Week
 - [6th Meeting](https://docs.google.com/document/d/1o4ZJI-iUOTtgg5KPWAYwiHGOHTUYwlfDHHUoB_1tpHo/edit?usp=sharing), 3.1.17; Weekly Updates (Future Goals), Plans for Next Week
+- [7th Meeting](https://docs.google.com/document/d/1nbpzaino71sSirvVD3Fm9aPdOkhhffwlvMAghnqZYhQ/edit?usp=sharing), 25.1.17; Server Talk, Next Semester, BugQuery as a Product
