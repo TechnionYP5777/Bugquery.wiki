@@ -12,3 +12,4 @@ https://docs.google.com/document/d/1goKYhJto3HvRsYinj21ygbbvgLcAJ7uM-_5SgMo0hLc/
 - [7th Meeting](https://docs.google.com/document/d/1nbpzaino71sSirvVD3Fm9aPdOkhhffwlvMAghnqZYhQ/edit?usp=sharing), 25.1.17; Server Talk, Next Semester, BugQuery as a Product
 #### Spring
  - [1st Meeting](https://docs.google.com/document/d/1AG4_60njp20o_0WeJ0z9-QDd81Gd6MRZrIm2QDBaTn8/edit?usp=sharing), 20.03.17; Goals for the Semester, New Features
+ - [2nd Meeting](https://docs.google.com/document/d/1sUGAdYhdsCWs_2iYTG4UazXb42jzdYcD90ucIr_WKA0/edit?usp=sharing), 2.4.17; Weeks 1-2, Plans for This Week
