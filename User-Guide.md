@@ -11,7 +11,7 @@ This section will help you install the plug-in, and teach you how to use it.
 
 ### Set Up
 
-To use this plug-in you must have Eclipse installed on your machine. The plug-in is supported in Eclipse Neon (which you can download from the [Eclipse Foundation website](http://www.eclipse.org/downloads/)). To install the latest version of the BugQuery plug-in please follow the directions in our [[Client Game Plug in Installation]] wiki. In the future, the plug-in will be available in the Eclipse marketplace.
+To use this plug-in you must have Eclipse installed on your machine. The plug-in is supported in Eclipse Neon (which you can download from the [Eclipse Foundation website](http://www.eclipse.org/downloads/)). We recommend [Eclipse IDE for Java Developers](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon3). To install the latest version of the BugQuery plug-in please follow the directions in our [[Client Game Plug in Installation]] wiki. In the future, the plug-in will be available in the Eclipse marketplace.
 
 ### Quickly Solve Bugs
 ![](https://raw.githubusercontent.com/TechnionYP5777/Bugquery/master/BugQueryServerSide/src/main/resources/static/img/guide/bugquery_window_select.png)
