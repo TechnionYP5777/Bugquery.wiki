@@ -5,12 +5,12 @@ In the `Help` menu in Eclipse, find `Install New Software...`
 Click on `Add...`, input the following, and click `OK`
 ```
 Name: BugQuery
-Location: http://yonilx.ddns.net:2017/feature
+Location: http://ssdlbugquery.cs.technion.ac.il/feature
 ```
-> ![Imgur](http://i.imgur.com/Qi44XN5.png)
+> ![Imgur](http://i.imgur.com/JjIwfGA.png)
 
 Select `BugQuery` from `BugQuery Tools`
-> ![Imgur](http://i.imgur.com/KrfkYy1.png)
+> ![Imgur](http://i.imgur.com/hZ3XqBc.png)
 
 Click `Next >`, accept the license, and then `Finish`. In this next window, press OK
 > ![Imgur](http://i.imgur.com/B8eKQef.png)
