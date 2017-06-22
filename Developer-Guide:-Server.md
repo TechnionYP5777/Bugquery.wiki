@@ -1,0 +1,8 @@
+## Overview
+`ssdl-bugquery.cs.technion.ac.il` is the address for the BugQuery server, which hosts both the application (website), and the MySQL database. The server's http port (80) is available outside the Technion at [ssdlbugquery.cs.technion.ac.il](http://ssdlbugquery.cs.technion.ac.il/).
+
+The BugQuery spring boot application is ran on the server using `run_server.sh`, a bash script located in `/home/amith/BugQueryServerSide/`. That script is installed as a systemd service, and is automatically started on boot. You can check the status of the application using `sudo systemctl status bugquery.service`.
+
+## Accessing the server
+### Setup a tunnel with SSH
+Set the destination server to `ssdl-bugquery.cs.technion.ac.il`, port 22. Tunnel in using a faculty SSH server that can be accessed externally (like `csl2.cs.technion.ac.il`, which uses the same credentials as t2).
