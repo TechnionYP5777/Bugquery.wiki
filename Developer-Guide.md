@@ -1,9 +1,9 @@
 # BugQuery - Developer Guide
-To contribute to BugQuery, clone it with `git`: navigate to your Eclipse workspace directory, and use the command `git clone git@github.com:TechnionYP5777/Bugquery.git` in your terminal. 
+If you'd like to contribute to the plugin, please use Eclipse for RCP and RAP Developers, which includes all the necessary packages, and also supports the server application. To work on the server application alone (the BugQuery website, most algorithms), most current versions of Eclipse will do.
 
-## Set Up BugQuery in Eclipse
-1. Launch Eclipse.
-2. Go to the `file` menu, and select `import...`
+## Setup BugQuery
+1. Clone BugQuery using `git clone git@github.com:TechnionYP5777/Bugquery.git`
+2. Launch Eclipse, go to the `file` menu, and select `import...`
 3. In the import dialog, select `Existing Maven Projects` from `Maven`
 4. For the root directory select `/Bugquery/BugQueryParent`, then click `Select All` and `Finish`
 5. These project were imported into your Eclipse workspace:
