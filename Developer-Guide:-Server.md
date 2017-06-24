@@ -6,3 +6,6 @@ The BugQuery spring boot application is ran on the server using `run_server.sh`,
 ## Accessing the server
 ### Setup a tunnel with SSH
 Set the destination server to `ssdl-bugquery.cs.technion.ac.il`, port 22. Tunnel in using a faculty SSH server that can be accessed externally (like `csl2.cs.technion.ac.il`, which uses the same credentials as t2).
+
+### Update the website
+Replace the `/home/amith/BugQueryServerSide/src` folder in the server with a newer version. Copy `/home/amith/BugQueryServerSide/application.properties` properties file (which defines the MySQL username, password, and the server's port) into `/home/amith/BugQueryServerSide/src/main/resources/`. Now restart the service with `sudo systemctl restart bugquery.service`.
