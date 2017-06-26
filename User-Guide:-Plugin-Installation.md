@@ -7,11 +7,11 @@ Open Eclipse, and select `Eclipse Marketplace...` from the `Help` menu.
 
 Search for "BugQuery" in the Marketplace Client and click on the `Install` button.
 
-![Imgur](http://i.imgur.com/fMLYBrU.png)
+![Imgur](http://i.imgur.com/o2A6Ost.png)
 
 Accept the license, and click `Finish`.
 
-![Imgur](http://i.imgur.com/ruAZbYJ.png)
+![Imgur](http://i.imgur.com/VQIV8tM.png)
 
 If you get a security warning click `OK`.
 
