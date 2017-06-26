@@ -3,7 +3,7 @@ Our plugin for Eclipse is available in the Eclipse Marketplace, [at this link](h
 ### Install from the IDE
 Open Eclipse, and select `Eclipse Marketplace...` from the `Help` menu. 
 
-![Imgur](http://i.imgur.com/ecGg2wK.png)
+![Imgur](http://i.imgur.com/BxaG0Aq.png)
 
 Search for "BugQuery" in the Marketplace Client and click on the `Install` button.
 
