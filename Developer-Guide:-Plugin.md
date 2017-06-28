@@ -26,3 +26,9 @@ To run the plugin in a separate environment, select the plugin project (`BugQuer
 In the Run Configurations window, locate `Eclipse Application` and select it. Press the `New` button (![Imgur](http://i.imgur.com/H5Y1Vny.gif)).
 
 ![Imgur](http://i.imgur.com/eFRTaaK.png)
+
+Choose a name for the new configuration, then click `Apply` and `Run`.
+
+![Imgur](http://i.imgur.com/xMR0VhS.png)
+
+The plugin should run in a new workspace now. 
