@@ -7,8 +7,9 @@ Plugin projects in Eclipse define their extension points and dependencies in a f
 After a program crashes we want to take its output and forward it to dispatch. We can gather the trace using these methods:
 - Using a button above the console, a behavior that's defined in the `com.bugquery.console` package. It uses the `org.eclipse.ui.console.consolePageParticipants` extension point for `ConsoleExtender.java`, which initializes an action - the button defined in `ConsoleQuery.java`.
 - Using a command handler (defined in `plugin.xml` using `org.eclipse.ui.handlers` and `org.eclipse.ui.commands`). The commands we currently support, defined in `com.bugquery.actions`:
-    - The `Get Trace from Clipboard` command, handled in `FromClipboard.java`. It uses the default toolkit to get the output from the system clipboard (function `fromClipboard()`), or opens up a `ClipboardDialog` in `fromClipboardDialog()`. A `ClipboardDialog`, defined in `ClipboardDialog.java` (in the `com.bugquery.stacktrace` package), is a dialog that automatically sends `ctrl+v` once the text field is in focus. The handler collects the output and sends it to `Dispatch.query(String)`.
-
+    - The `Get Trace from Clipboard` command, handled in `FromClipboard.java`. It uses the default toolkit to get the output from the system clipboard (function `fromClipboard()`), or opens up a `ClipboardDialog` (in `fromClipboardDialog()`). A `ClipboardDialog`, defined in `ClipboardDialog.java` (in the `com.bugquery.stacktrace` package), is an extended `InputDialog` that automatically sends `ctrl+v` once the text field is in focus. The handler collects the output and sends it to `Dispatch.query(String)`.
+    - The `Get Trace from Console` command, handled in `FromConsole.java`. It looks for the latest terminated console in the console manager, and dispatches its content.
+    - The `Get Trace from Input Window` command, handled in `FromInputDialog.java`. It opens a different extended `InputDialog`, which supports multiple lines, defined in `ExtendedDialog.java`. The handler takes the input from the user and forwards it to `Dispatch.query(String)`.
 
 ### Marker factory
 ### Dispatch
