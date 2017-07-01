@@ -69,4 +69,4 @@ You can now re-run your code, and HURRAY ! It works !
     <img src="http://i.imgur.com/P1qmz0b.jpg" align="center" width="250" alt="no tiles game">
 </p>
 
-Good job programmer ! and good job Bugquery !
+Good job programmer ! and good job BugQuery !
