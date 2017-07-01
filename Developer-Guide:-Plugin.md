@@ -1,5 +1,15 @@
 This guide assumes you meet the requirements described in [[our developer guide|Developer Guide]], and that you followed the setup instructions that appear there.
 
+
+### Table of contents
+- [Plugin content](#plugin-content)
+    - [Metadata](#metadata)
+    - [Extracting traces](#extracting-traces)
+    - [Dispatch](#dispatch)
+- [Test the plugin in Eclipse](#test-the-plugin-in-eclipse)
+- [Ship a new version](#ship-a-new-version)
+
+
 ## Plugin content
 ### Metadata
 Plugin projects in Eclipse define their extension points and dependencies in a file called `plugin.xml`, which, in our case, is located in `BugQueryPlugin/plugin.xml`. Menus and keyboard shortcuts are also defined here, along with the ID and version of the plugin.
@@ -16,8 +26,6 @@ After collecting the trace output, we send it to the website and initialize mark
 
 `sendBugQuery()` uses a POST request to the address `urlStr = "http://ssdlbugquery.cs.technion.ac.il/stacks"`, to get the address to which the user needs to be referred for answers. `query()` opens that link in the browser, and calls `markersInit(String, String)` that puts markers on the relevant lines.
 
-### Marker factory
-
 ## Test the plugin in Eclipse
 To run the plugin in a separate environment, select the plugin project (`BugQueryPlugin`) in the project explorer, and select `Run Configurations...` from the `Run` menu.
 
@@ -31,4 +39,33 @@ Choose a name for the new configuration, then click `Apply` and `Run`.
 
 ![Imgur](http://i.imgur.com/xMR0VhS.png)
 
-The plugin should run in a new workspace now. 
+The plugin should run in a new workspace now.
+
+## Ship a new version
+
+Update the version number in `BugQueryPlugin\plugin.xml` and `BugQueryFeature\feature.xml` (also `category.xml`).
+
+![Imgur](http://i.imgur.com/vvkMuYw.png)
+
+Right click the feature project, and select `Export...`
+
+![Imgur](http://i.imgur.com/YOSeuDp.png)
+
+Select `Deployable features` from `Plug-in Development`
+
+![Imgur](http://i.imgur.com/EQszf9h.png)
+
+Select a destination.
+
+![Imgur](http://i.imgur.com/i8NfVuv.png)
+
+In the `Options` tab, select `category.xml` where it says `Categorize repository:`, and click `Finish`.
+
+![Imgur](http://i.imgur.com/40oIIve.png)
+
+The feature project will be exported. To be safe, make sure you can add the destination as a repository; in the `Help` menu, select `Install New Software...`, and add your destination as a local repository. BugQuery should show up, categorized correctly - you can test install it too.
+
+![Imgur](http://i.imgur.com/e6zMqgG.png)
+![Imgur](http://i.imgur.com/8lCtpL9.png)
+
+Next, replace the files in `BugQueryServerSide/src/main/resources/static/feature` with your destination folder, and push to git, and publish a new version of the site (see [[Developer Guide: Server]]).
