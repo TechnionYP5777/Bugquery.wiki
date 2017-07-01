@@ -1,10 +1,10 @@
 Welcome to the BugQuery wiki! Here you'll find anything you need in order to get started with using BugQuery or developing it.
-# User Guide
+## User Guide
 * [User Guide](https://github.com/TechnionYP5777/Bugquery/wiki/User-Guide)
 * [User Guide: Plugin Installation](https://github.com/TechnionYP5777/Bugquery/wiki/User-Guide:-Plugin-Installation)
 * [User Guide: Plugin Uninstallation](https://github.com/TechnionYP5777/Bugquery/wiki/User-Guide:-Plugin-Uninstallation)
 * [Client Game Plug in Installation](https://github.com/TechnionYP5777/Bugquery/wiki/Client-Game-Plug-in-Installation)
-# Developer Guide
+## Developer Guide
 * [Developer Guide](https://github.com/TechnionYP5777/Bugquery/wiki/Developer-Guide)
 * [Developer Guide: Database](https://github.com/TechnionYP5777/Bugquery/wiki/Developer-Guide:-Database)
 * [Developer Guide: Plugin](https://github.com/TechnionYP5777/Bugquery/wiki/Developer-Guide:-Plugin)
