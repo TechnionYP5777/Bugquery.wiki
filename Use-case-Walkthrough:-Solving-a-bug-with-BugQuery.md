@@ -1,3 +1,13 @@
+## BugQuery use-case project
+For those who want to go through the bug-solving process in-person.
+
+Download [this](https://github.com/TechnionYP5777/Bugquery/files/1116990/Yogi_Puzzle.zip) example and import it as a maven project. 
+Now try and solve the bug yourself with the assistance of Bugquery. 
+
+You can find some guidance in this walkthrough if it is required.
+
+# Walkthrough
+
 So.. You've got into a new project. You made a cool tile puzzle game.
 
 <p align="center">
