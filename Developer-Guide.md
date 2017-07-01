@@ -8,7 +8,22 @@ BugQuery is comprised of 3 codependent projects:
 If you'd like to contribute to the plugin, please use [Eclipse for RCP and RAP Developers](http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/neon3), which includes all the necessary packages, and also supports the server application. To work on the server application alone (the BugQuery website, most algorithms), most current versions of Eclipse will do.
 
 ## Setup BugQuery
-1. Clone BugQuery using `git clone git@github.com:TechnionYP5777/Bugquery.git`
-2. Launch Eclipse, go to the `file` menu, and select `import...`
-3. In the import dialog, select `Existing Maven Projects` from `Maven`
-4. For the root directory select `/Bugquery/BugQueryParent`, then click `Select All` and `Finish`
+Clone BugQuery using git (`git clone git@github.com:TechnionYP5777/Bugquery.git` or )
+
+![Imgur](http://i.imgur.com/OyDLJe8.png)
+
+Launch Eclipse, go to the `File` menu, and select `Import...`
+
+![Imgur](http://i.imgur.com/rt7yVPz.png)
+
+In the Import dialog, select `Existing Maven Projects` from `Maven`
+
+![Imgur](http://i.imgur.com/JYNr9ha.png)
+
+For the Root directory select `/Bugquery`, then click `Select All` and `Finish`
+
+![Imgur](http://i.imgur.com/91jggfn.png)
+
+BugQuery should appear in your workspace now.
+
+![Imgur](http://i.imgur.com/aQBNJQl.png)
