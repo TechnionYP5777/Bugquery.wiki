@@ -31,7 +31,7 @@ And add these images with GetResource():
     <img src="http://i.imgur.com/yD3KcOc.png" align="middle" height="60" alt="getResource code">
 </p>
 
-But.. OH NO !!
+We run the project, but... OH NO !!
 You've got an exception ! 
 <p align="center">
     <img src="http://i.imgur.com/cx1HGE1.png" align="middle" width="700" alt="stack-trace">
