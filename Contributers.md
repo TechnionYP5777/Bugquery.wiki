@@ -3,10 +3,10 @@ _For the purpose of fulfilling the "Yearly Project in Software Engineering" cour
 Under the guidance of [Adi Omari](https://github.com/AdiOmari) and [Yossi Gil](https://github.com/yossigil).
 * [Amit Ohayon](https://github.com/AmitOhayon)
 * [Doron Meshulam](https://github.com/mdoron)
-* [Ziv Izhar](https://github.com/ZivIzhar)
-* [Yonatan Zarecki](https://github.com/yonzarecki)
-* [Yosef Raisman](https://github.com/yosefraisman)
 * [Roded Zats](https://github.com/rodedzats)
 * [Tony Lekhtman](https://github.com/tonylekhtman)
+* [Yonatan Zarecki](https://github.com/yonzarecki)
+* [Yosef Raisman](https://github.com/yosefraisman)
+* [Ziv Izhar](https://github.com/ZivIzhar)
 
 Names are ordered alphabetically.
