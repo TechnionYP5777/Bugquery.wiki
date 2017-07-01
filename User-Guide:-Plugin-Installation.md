@@ -4,10 +4,10 @@ Our plugin for Eclipse is available in the Eclipse Marketplace, [at this link](h
 If your installation of Eclipse doesn't include a Marketplace client, go to the [[this section|User Guide: Plugin Installation#Install without Eclipse Marketplace]]. 
 
 ### Table of contents
-- [[Install using Eclipse Marketplace|User Guide: Plugin Installation#Install using Eclipse Marketplace]]
-    - [[Install from the IDE|User Guide: Plugin Installation#Install from the IDE]]
-    - [[Install from the Eclipse Marketplace Website|User Guide: Plugin Installation#Install from the Eclipse Marketplace Website]]
-- [[Install without Eclipse Marketplace|User Guide: Plugin Installation#Install without Eclipse Marketplace]]
+- [[Install using Eclipse Marketplace|User Guide: Plugin Installation#install using eclipse marketplace]]
+    - [[Install from the IDE|User Guide: Plugin Installation#install from the ide]]
+    - [[Install from the Eclipse Marketplace Website|User Guide: Plugin Installation#install from the eclipse marketplace website]]
+- [[Install without Eclipse Marketplace|User Guide: Plugin Installation#install without eclipse marketplace]]
 
 ## Install using Eclipse Marketplace
 ### Install from the IDE
