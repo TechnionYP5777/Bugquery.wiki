@@ -1,4 +1,4 @@
-Welcome to the BugQuery wiki! Here you'll find anything you need in order to get started with using BugQuery or developing it.
+Welcome to the BugQuery wiki! Here you'll find anything you need in order to get started with BugQuery - as user or as developer.
 ## User Guide
 * [User Guide](https://github.com/TechnionYP5777/Bugquery/wiki/User-Guide)
 * [User Guide: Plugin Installation](https://github.com/TechnionYP5777/Bugquery/wiki/User-Guide:-Plugin-Installation)
