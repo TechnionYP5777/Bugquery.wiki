@@ -86,3 +86,7 @@ The plugin will now install.
 When the installation is complete, click `Yes` to restart the program and use the plugin.
 
 ![Imgur](http://i.imgur.com/d1UL7ny.png)
+
+
+### Hacky way:
+Download [https://github.com/TechnionYP5777/Bugquery/blob/master/BugQueryServerSide/src/main/resources/static/feature/plugins/com.bugquery.plugin_0.5.0.jar](https://github.com/TechnionYP5777/Bugquery/blob/master/BugQueryServerSide/src/main/resources/static/feature/plugins/com.bugquery.plugin_0.5.0.jar) and put it in your Eclipse directory, in the `dropins` folder.
