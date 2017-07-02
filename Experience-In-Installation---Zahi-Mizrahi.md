@@ -21,4 +21,10 @@ First, I needed to choose the project I want to run the plugin on, I choose to w
 
 of course we will get runtime exception of `java.lang.ArrayIndexOutOfBoundsException` 
 
-I used bugquery plugin tool, and it opens (very fast, by the way) a web that shows me 
+I used bugquery plugin tool, and it opens (very fast, by the way) a web that shows me the most closests results in StackOverflow.
+
+
+# Issues I opened: 
+
+https://github.com/TechnionYP5777/Bugquery/issues/184
+
