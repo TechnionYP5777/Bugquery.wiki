@@ -12,3 +12,11 @@
 ![image](https://user-images.githubusercontent.com/23057130/27768811-e289ea32-5f24-11e7-9fd4-41be595f4423.png)
 
 4. some Accepts alerts, and then it worked! 
+
+## Working with the Plugin 
+First, I needed to choose the project I want to run the plugin on, I choose to work on example project with the following code I wrote: 
+
+ ![](http://i67.tinypic.com/eu0pp4.png)
+ 
+
+of course we will get runtime exception of _java.lang.ArrayIndexOutOfBoundsException _
