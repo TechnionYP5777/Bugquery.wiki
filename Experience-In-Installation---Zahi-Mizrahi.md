@@ -19,4 +19,4 @@ First, I needed to choose the project I want to run the plugin on, I choose to w
  ![](http://i67.tinypic.com/eu0pp4.png)
  
 
-of course we will get runtime exception of _java.lang.ArrayIndexOutOfBoundsException _
+of course we will get runtime exception of `java.lang.ArrayIndexOutOfBoundsException` 
