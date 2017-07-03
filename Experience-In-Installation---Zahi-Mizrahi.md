@@ -29,6 +29,7 @@ I used bugquery plugin tool, and it opens (very fast, by the way) a web that sho
 https://github.com/TechnionYP5777/Bugquery/issues/184
 https://github.com/TechnionYP5777/Bugquery/issues/186
 https://github.com/TechnionYP5777/Bugquery/issues/193
+https://github.com/TechnionYP5777/Bugquery/issues/195
 
 # Opinions 
 BugQuery is very innovative and helpful. It provides solutions to runtime errors in very convienent ways. 
