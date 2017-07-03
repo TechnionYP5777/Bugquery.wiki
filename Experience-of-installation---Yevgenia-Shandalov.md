@@ -62,4 +62,5 @@ Seems helpful in case of exceptions you're no familiar with
 
 ## Bugs detected
 In issue #185 no info about RunTimeException
+<br/>
 In issue #196, problem in TraceMarker
