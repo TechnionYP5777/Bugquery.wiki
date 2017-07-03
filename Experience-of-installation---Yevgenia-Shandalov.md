@@ -30,9 +30,9 @@ public class User {
 }
 
 public class Check {
-	public static void main(String[] args) {
+	public static void main(String[] args) throws FileNotFoundException {
 		User s=new User("danny");
-		assertEquals(s.getUserName(), "danny");
+		assertEquals(s.getUserName(), "yossi");
 		assertEquals((new User(null)).getUserName(), "cloom");
 		OptionalInt a;
 		if (s.getAge()>2) 
@@ -41,6 +41,17 @@ public class Check {
 			a=OptionalInt.of(s.getAge());
 		System.out.println(a.getAsInt());
 		
+		List<Integer> g=new ArrayList<>();
+		g.add(5);
+		g.add(6);
+		g.add(7);
+		g.get(-1);
+		g.get(8);
+		
+		File file = new File("file.txt");
+		FileReader fr = new FileReader(file); 
+		List<String> ls=null;
+		ls.get(0);
 	}
 }
 
@@ -51,3 +62,4 @@ Seems helpful in case of exceptions you're no familiar with
 
 ## Bugs detected
 In issue #185 no info about RunTimeException
+In issue #196, problem in TraceMarker
