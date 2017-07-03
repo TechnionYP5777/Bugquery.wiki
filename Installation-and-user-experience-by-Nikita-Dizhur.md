@@ -29,4 +29,5 @@ I think there is a bug in GUI: (happens sometimes)
 ![](https://user-images.githubusercontent.com/20992584/27788234-75e2b720-5ff0-11e7-92c3-c12f1a8c7b96.png)
 And the project is shown as not chosen.
 4. Then I drag the mouse over the tab and it suddenly shows as chosen.
-
+<br><br><br><br><br>
+I checked the Markers View and it works perfectly. it's really convenient.
