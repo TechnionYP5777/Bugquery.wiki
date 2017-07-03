@@ -1,17 +1,22 @@
+## Installation Experience
 Entered marketplace<br>
-![http://imgur.com/a/KtaYz](http://imgur.com/a/KtaYz)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/1.png)<br>
 Pressed install, agreed with license agreement and then:<br>
-![http://imgur.com/a/IXY9Q](http://imgur.com/a/IXY9Q)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/2.png)<br>
 Installed plugin and restarted eclipse. Installation is complete.<br>
-<br><br><br><br>
-![http://imgur.com/a/EOasF](http://imgur.com/a/EOasF)<br>
+<br><br>
+### In conclusion I would say that Installation Guide is really well written and easy to understand.
+<br><br><br><br><br><br>
+## User Experience
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/3.png)<br>
 but for next program:<br>
-![http://imgur.com/a/rD1sJ](http://imgur.com/a/rD1sJ)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/4.png)<br>
 I receive:<br>
-![http://imgur.com/a/fpq63](http://imgur.com/a/fpq63)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/5.png)<br>
 while "hello" is clearly a console output.<br>
 I was told that this is expected behavior, though I think that it's not described clear enough.<br>
-<br><br>
-![http://imgur.com/a/0nqyN](http://imgur.com/a/0nqyN)<br>
+<br><br><br><br>
+In user manual is written:<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/6.png)<br>
 but they are not?<br>
-![http://imgur.com/a/Py8Nx](http://imgur.com/a/Py8Nx)<br>
+![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/7.png)<br>
