@@ -20,7 +20,7 @@ First, locate BugQuery's menu in the Eclipse menubar. Click the arrow next to th
 ![Imgur](http://i.imgur.com/3JPAxq3.png)
 
 ### Send your output to BugQuery
-There are several methods you can use to debug with BugQuery. The plug-in will use whichever method you choose to retrieve the stack trace (which includes details about your execution), and then will display search results from our database in your default browser. BugQuery Markers will be added to the relevant lines in your code.
+There are several methods you can use to debug with BugQuery. The plug-in will use whichever method you choose to retrieve the stack trace (which includes details about your execution), and then will display search results from our database in your default browser. BugQuery Markers will be added to the relevant lines in your code. After every launch you'll need to press the BugQuery button again (or to press `Ctrl`+`6`) in order to place the markers again in the right position.
 
 With the BugQuery plug-in installed, you can choose from this selection of stack extraction methods:
 
