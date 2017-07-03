@@ -32,7 +32,7 @@ And the project is shown as not chosen.
 4. Then I drag the mouse over the tab and it suddenly shows as chosen.
 <br><br><br><br><br>
 I checked the Markers View and it works good. it's really convenient.<br>
-But there is a strange behavior. If Marking was about one exception and the I put another one instead of it on the same line, the marker still shows the previous exception.
+But there is a strange behavior. If Marking was about one exception and the I put another one instead of it on the same line, the marker still shows the previous exception. I was told that it's excected behevior but it's really irritating.
 <br><br><br><br><br>
 Then I checked the site. It's good and intuitive.<br>
 But the facebook group link shows: "The link you followed may have expired, or the Page may only be visible to an audience that you aren't in."<br>
