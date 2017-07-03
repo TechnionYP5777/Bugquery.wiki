@@ -32,3 +32,9 @@ And the project is shown as not chosen.
 4. Then I drag the mouse over the tab and it suddenly shows as chosen.
 <br><br><br><br><br>
 I checked the Markers View and it works perfectly. it's really convenient.
+<br><br><br><br><br>
+Then I checked the site. It's good and intuitive.<br>
+But the facebook group link shows: "The link you followed may have expired, or the Page may only be visible to an audience that you aren't in."<br>
+And button "© 2016 BugQuery" doesn't seem to do something.
+<br>
+### In conclusion: good job. It was a nice experience.
