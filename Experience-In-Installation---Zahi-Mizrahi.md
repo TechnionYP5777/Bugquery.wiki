@@ -27,4 +27,12 @@ I used bugquery plugin tool, and it opens (very fast, by the way) a web that sho
 # Issues I opened: 
 
 https://github.com/TechnionYP5777/Bugquery/issues/184
+https://github.com/TechnionYP5777/Bugquery/issues/186
+https://github.com/TechnionYP5777/Bugquery/issues/193
+
+# Opinions 
+BugQuery is very innovative and helpful. It provides solutions to runtime errors in very convienent ways. 
+The GUI is very basic and easy to use. This plugin can help to developers.
+However, it seems that are several errors that appear when you try edge cases in the system. their plugin doesn't extract the exception from the console, and can't find complicated exceptions.
+The answer for my issues was quick but not best in my point of view. most of the issues they just answered they're gonna do changes and closed my issues with no changes made.  
 
