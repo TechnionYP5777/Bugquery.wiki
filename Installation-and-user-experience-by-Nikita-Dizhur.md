@@ -19,6 +19,7 @@ I was told that this is expected behavior, though I think that it's not describe
 In user manual is written:<br>
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/6.png)<br>
 but they are not?<br>
+maybe it's because of multiple warnings in the line. anyway, after some time it started to work fine.
 ![](https://raw.githubusercontent.com/TechnionYP5777/UpAndGo/d64b71e2ad3901601eeeeaf7a82d9490798b00b0/7.png)<br>
 <br><br><br>
 I think there is a bug in GUI: (happens sometimes)
