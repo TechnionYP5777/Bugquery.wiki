@@ -30,6 +30,7 @@ https://github.com/TechnionYP5777/Bugquery/issues/184
 https://github.com/TechnionYP5777/Bugquery/issues/186
 https://github.com/TechnionYP5777/Bugquery/issues/193
 https://github.com/TechnionYP5777/Bugquery/issues/195
+https://github.com/TechnionYP5777/Bugquery/issues/197
 
 # Opinions 
 BugQuery is very innovative and helpful. It provides solutions to runtime errors in very convienent ways. 
